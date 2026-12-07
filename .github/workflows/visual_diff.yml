@@ -60,7 +60,7 @@ jobs:
         shell: bash
 
       - name: Run visual diff
-        uses: Quantum-Electronic-Devices/pdf-visual-diff@fde4b2edd2e338621c2931364c7dc5f8e99f2c42 # v1.2.0
+        uses: Quantum-Electronic-Devices/pdf-visual-diff@e08e74e2adf45e359dc77532a93e10f962364339 # v1.3.0
         with:
           dpi: 100
           directory-a: ./visual_diff/release
